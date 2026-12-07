@@ -1,0 +1,159 @@
+{
+  "version": 2,
+  "name": "Nord",
+  "description": "An arctic, north-bluish color palette",
+  "author": "arnochauveau",
+  "tokens": {
+    "--color-syntax-version": {
+      "dark": "#a3be8c"
+    },
+    "--color-surface-page": {
+      "light": "#eceff4",
+      "dark": "#2e3440"
+    },
+    "--color-surface-subtle": {
+      "light": "#eceff4",
+      "dark": "#2e3440"
+    },
+    "--color-surface-raised": {
+      "light": "#eceff4",
+      "dark": "#2e3440"
+    },
+    "--color-fg-default": {
+      "light": "#2e3440",
+      "dark": "#d8dee9"
+    },
+    "--color-fg-strong": {
+      "light": "#2e3440",
+      "dark": "#d8dee9"
+    },
+    "--color-fg-subtle": {
+      "light": "#3b4252",
+      "dark": "#d8dee9"
+    },
+    "--color-fg-muted": {
+      "light": "#3b4252",
+      "dark": "#d8dee9"
+    },
+    "--color-fg-link": {
+      "light": "#3b4252",
+      "dark": "#d8dee9"
+    },
+    "--color-line-subtle": {
+      "light": "#e5e9f0",
+      "dark": "#3b4252"
+    },
+    "--color-line-default": {
+      "light": "#e5e9f0",
+      "dark": "#3b4252"
+    },
+    "--color-line-strong": {
+      "light": "#e5e9f0",
+      "dark": "#3b4252"
+    },
+    "--color-fg-secondary": {
+      "light": "#2e3440",
+      "dark": "#eceff4"
+    },
+    "--color-surface-selection": {
+      "light": "#2e3440",
+      "dark": "#eceff4"
+    },
+    "--color-surface-selection-focus": {
+      "light": "#2e3440",
+      "dark": "#eceff4"
+    },
+    "--color-fill-primary": {
+      "light": "#88c0d0",
+      "dark": "#88c0d0"
+    },
+    "--color-fg-on-primary": {
+      "light": "#2e3440",
+      "dark": "#2e3440"
+    },
+    "--color-fg-on-secondary": {
+      "light": "#2e3440",
+      "dark": "#d8dee9"
+    },
+    "--color-fg-on-neutral-subtle": {
+      "light": "#2e3440",
+      "dark": "#d8dee9"
+    },
+    "--color-fill-secondary": {
+      "light": "#d8dee9",
+      "dark": "#4c566a"
+    },
+    "--color-fill-neutral-subtle": {
+      "light": "#d8dee9",
+      "dark": "#4c566a"
+    },
+    "--color-line-selected": {
+      "light": "#e5e9f0",
+      "dark": "#434c5e"
+    },
+    "--color-line-focus": {
+      "light": "#e5e9f0",
+      "dark": "#434c5e"
+    },
+    "--color-surface-selected": {
+      "light": "#d8dee9",
+      "dark": "#434c5e"
+    },
+    "--color-surface-hover": {
+      "light": "#d8dee9",
+      "dark": "#434c5e"
+    },
+    "--color-syntax-string": {
+      "light": "#a3be8c",
+      "dark": "#a3be8c"
+    },
+    "--color-syntax-number": {
+      "light": "#5e81ac",
+      "dark": "#88c0d0"
+    },
+    "--color-syntax-boolean": {
+      "light": "#d08770",
+      "dark": "#81a1c1"
+    },
+    "--color-syntax-constant": {
+      "light": "#b48ead",
+      "dark": "#d8dee9"
+    },
+    "--color-syntax-property": {
+      "light": "#d08770",
+      "dark": "#81a1c1"
+    },
+    "--color-syntax-name": {
+      "light": "#a3be8c",
+      "dark": "#a3be8c"
+    },
+    "--color-syntax-attribute": {
+      "light": "#bf616a",
+      "dark": "#d08770"
+    },
+    "--color-syntax-header-name": {
+      "light": "#d08770",
+      "dark": "#ebcb8b"
+    },
+    "--color-syntax-cookie-value": {
+      "light": "#2e3440",
+      "dark": "#d8dee9"
+    },
+    "--color-syntax-punctuation": {
+      "light": "#4c566a",
+      "dark": "#81a1c1"
+    },
+    "--color-syntax-meta": {
+      "light": "#4c566a",
+      "dark": "#81a1c1"
+    },
+    "--color-syntax-query-comment": {
+      "light": "#4c566a",
+      "dark": "#4c566a"
+    },
+    "--color-syntax-comment": {
+      "light": "#4c566a",
+      "dark": "#4c566a"
+    }
+  }
+}
