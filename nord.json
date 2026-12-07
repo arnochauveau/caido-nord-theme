@@ -11,14 +11,6 @@
       "light": "#eceff4",
       "dark": "#2e3440"
     },
-    "--color-surface-subtle": {
-      "light": "#eceff4",
-      "dark": "#2e3440"
-    },
-    "--color-surface-raised": {
-      "light": "#eceff4",
-      "dark": "#2e3440"
-    },
     "--color-fg-default": {
       "light": "#2e3440",
       "dark": "#d8dee9"
@@ -154,6 +146,14 @@
     "--color-syntax-comment": {
       "light": "#4c566a",
       "dark": "#4c566a"
+    },
+    "--color-surface-subtle": {
+      "light": "#eceff4",
+      "dark": "#3b4252"
+    },
+    "--color-surface-raised": {
+      "light": "#eceff4",
+      "dark": "#2e3440"
     }
   }
 }
